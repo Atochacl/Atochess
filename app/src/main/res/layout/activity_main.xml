@@ -24,8 +24,8 @@
 
         <ImageView
             android:id="@+id/tvAppIcon"
-            android:layout_width="169dp"
-            android:layout_height="169dp"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
             android:src="@drawable/logo_atochess"
             android:scaleType="fitCenter"
             android:adjustViewBounds="true"

@@ -45,7 +45,8 @@ Antes de cada versión nueva subir `versionCode` (y `versionName`) en
    con al menos 12 testers durante 14 días antes de poder publicar en
    producción. Conviene empezar esto cuanto antes.
 4. Ficha de la tienda en ES y EN: nombre, descripción corta y larga, ícono
-   512x512, gráfico de funciones 1024x500 y capturas de pantalla.
+   512x512 (`docs/play/icono-512.png`; el logo original en alta está en
+   `docs/play/logo-original.png`), gráfico de funciones 1024x500 y capturas de pantalla.
 5. Clasificación de contenido: cuestionario IARC (juego de mesa, sin
    violencia ni compras).
 6. Público objetivo: indicar edades. Si se incluye a menores de 13 años
