@@ -26,7 +26,7 @@
             android:id="@+id/tvAppIcon"
             android:layout_width="169dp"
             android:layout_height="169dp"
-            android:src="@drawable/logo_marsan"
+            android:src="@drawable/logo_atochess"
             android:scaleType="fitCenter"
             android:adjustViewBounds="true"
             android:contentDescription="@string/app_name"

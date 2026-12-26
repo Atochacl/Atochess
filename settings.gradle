@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MarsanChess"
+rootProject.name = "Atochess"
 include ':app'

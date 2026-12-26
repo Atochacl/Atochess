@@ -1,8 +1,8 @@
-# Política de privacidad de Marsan Chess
+# Política de privacidad de Atochess
 
 Última actualización: 13 de octubre de 2026
 
-Marsan Chess es un juego de ajedrez para Android. Esta política explica qué
+Atochess es un juego de ajedrez para Android. Esta política explica qué
 datos usa la app.
 
 **Datos que guarda la app.** El nombre de jugador que escribes, tus
@@ -14,7 +14,7 @@ Internet, no tiene anuncios, no usa herramientas de analítica y no comparte
 información con terceros.
 
 **Cómo borrar tus datos.** Puedes borrar el historial y las grabaciones
-desde la app. Al desinstalar Marsan Chess se elimina todo.
+desde la app. Al desinstalar Atochess se elimina todo.
 
 **Niños.** La app no recopila datos de nadie, incluidos menores de edad.
 
@@ -25,11 +25,11 @@ actualizará antes de publicarlas.
 
 ---
 
-# Marsan Chess Privacy Policy
+# Atochess Privacy Policy
 
 Last updated: October 13, 2026
 
-Marsan Chess is a chess game for Android. This policy explains what data
+Atochess is a chess game for Android. This policy explains what data
 the app uses.
 
 **Data the app stores.** The player name you enter, your preferences
@@ -41,7 +41,7 @@ no ads, uses no analytics tools and shares no information with third
 parties.
 
 **How to delete your data.** You can delete your history and recordings
-from within the app. Uninstalling Marsan Chess removes everything.
+from within the app. Uninstalling Atochess removes everything.
 
 **Children.** The app does not collect data from anyone, including minors.
 

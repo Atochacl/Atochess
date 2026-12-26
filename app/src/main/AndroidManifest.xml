@@ -8,7 +8,7 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="false"
         android:enableOnBackInvokedCallback="true"
-        android:theme="@style/Theme.MarsanChess"
+        android:theme="@style/Theme.Atochess"
         android:networkSecurityConfig="@xml/network_security_config">
 
         <!-- Android 16 ignora el bloqueo a vertical en tablets y plegables.
@@ -23,7 +23,7 @@
             android:name=".ui.main.SplashActivity"
             android:exported="true"
             android:screenOrientation="portrait"
-            android:theme="@style/Theme.MarsanChess.Splash">
+            android:theme="@style/Theme.Atochess.Splash">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
@@ -35,7 +35,7 @@
             android:name=".ui.main.LanguageSelectActivity"
             android:exported="false"
             android:screenOrientation="portrait"
-            android:theme="@style/Theme.MarsanChess.Splash"/>
+            android:theme="@style/Theme.Atochess.Splash"/>
 
         <!-- Menú principal -->
         <activity

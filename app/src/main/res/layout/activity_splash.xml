@@ -11,6 +11,6 @@
         android:layout_height="match_parent"
         android:src="@drawable/splash_screen"
         android:scaleType="centerCrop"
-        android:contentDescription="Marsan Chess"/>
+        android:contentDescription="Atochess"/>
 
 </FrameLayout>
