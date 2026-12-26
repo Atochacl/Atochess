@@ -53,7 +53,7 @@
         android:layout_marginBottom="24dp"/>
 
     <!-- Nueva partida -->
-    <Button
+    <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/btnEndPlayAgain"
         android:layout_width="match_parent"
         android:layout_height="50dp"
@@ -64,7 +64,7 @@
         android:layout_marginBottom="10dp"/>
 
     <!-- Menú principal -->
-    <Button
+    <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/btnEndMainMenu"
         android:layout_width="match_parent"
         android:layout_height="50dp"

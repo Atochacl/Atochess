@@ -117,7 +117,12 @@ class BoardView @JvmOverloads constructor(context: Context, attrs: AttributeSet?
     // ===================== MEDIDAS =====================
 
     override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
-        val size = MeasureSpec.getSize(widthMeasureSpec)
+        // Cuadrado, sin pasarse del alto disponible: en el replay, con el panel
+        // de análisis abierto, el tablero se achica y los botones siguen a la vista.
+        val width  = MeasureSpec.getSize(widthMeasureSpec)
+        val height = MeasureSpec.getSize(heightMeasureSpec)
+        val size = if (MeasureSpec.getMode(heightMeasureSpec) == MeasureSpec.UNSPECIFIED) width
+                   else minOf(width, height)
         setMeasuredDimension(size, size)
     }
 

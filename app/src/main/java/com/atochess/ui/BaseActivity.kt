@@ -24,13 +24,17 @@ open class BaseActivity : AppCompatActivity() {
      */
     protected fun applySystemBars(root: View, backgroundColor: Int) {
         root.applySystemBarsPadding()
-        matchSystemBarIcons(root, backgroundColor)
+        matchSystemBarIcons(backgroundColor)
     }
 
-    /** Íconos oscuros en las barras del sistema si el fondo es claro, claros si es oscuro. */
-    protected fun matchSystemBarIcons(root: View, backgroundColor: Int) {
+    /**
+     * Íconos oscuros en las barras del sistema si el fondo es claro, claros si es oscuro.
+     * Usa window.decorView (lo crea si falta): así funciona aunque se llame antes de
+     * setContentView, como hace GameReplayActivity (con la vista raíz se cerraba la app).
+     */
+    protected fun matchSystemBarIcons(backgroundColor: Int) {
         val lightBackground = ColorUtils.calculateLuminance(backgroundColor) > 0.5
-        WindowCompat.getInsetsController(window, root).apply {
+        WindowCompat.getInsetsController(window, window.decorView).apply {
             isAppearanceLightStatusBars     = lightBackground
             isAppearanceLightNavigationBars = lightBackground
         }
