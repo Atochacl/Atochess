@@ -48,8 +48,7 @@ class MainActivity : BaseActivity() {
         val d = resources.displayMetrics.density
 
         binding.root.setBackgroundColor(palette.background)
-        // Logo (ImageView) teñido con el acento de la paleta
-        binding.tvAppIcon.setColorFilter(palette.accent)
+        // El logo (tvAppIcon) va a todo color: no se tiñe con la paleta
         binding.tvAppName.setTextColor(palette.textPrimary)
         binding.tvTagline.setTextColor(palette.textSecondary)
 
