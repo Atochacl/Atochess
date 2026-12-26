@@ -1,4 +1,4 @@
-# Marsan Chess
+# Atochess
 
 App de ajedrez para Android (Kotlin, Views + ViewBinding, sin Compose). Se juega
 contra Stockfish (con respaldo de un motor propio), en modo 2 jugadores en el mismo
@@ -13,7 +13,7 @@ No hay emulador configurado; la verificación es compilar + tests + Lint, y la p
 visual la hace el usuario en su teléfono (arm64).
 
 ```bash
-scripts/gradle-cli.sh assembleDebug          # APK debug (com.marsan.chess.debug)
+scripts/gradle-cli.sh assembleDebug          # APK debug (com.atochess.debug)
 scripts/gradle-cli.sh testDebugUnitTest      # tests JVM (perft del motor, FEN, UCI)
 scripts/gradle-cli.sh lintDebug              # informe en app/build/reports/lint-results-debug.txt
 scripts/gradle-cli.sh assembleRelease        # comprueba R8/ProGuard

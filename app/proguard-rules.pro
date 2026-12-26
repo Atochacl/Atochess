@@ -1,10 +1,10 @@
-# Marsan Chess — ProGuard / R8
+# Atochess — ProGuard / R8
 
 # Modelos de datos (Room) y motor: se conservan completos.
 # Los enums se guardan por NOMBRE en la base de datos (GameResult, GameMode...),
 # así que no deben ofuscarse.
--keep class com.marsan.chess.data.** { *; }
--keep class com.marsan.chess.engine.** { *; }
+-keep class com.atochess.data.** { *; }
+-keep class com.atochess.engine.** { *; }
 
 # Kotlin Coroutines
 -keepnames class kotlinx.coroutines.internal.MainDispatcherFactory {}

@@ -1,4 +1,4 @@
-# Publicar Marsan Chess en Google Play
+# Publicar Atochess en Google Play
 
 Pasos para la primera publicación. Lo que ya está resuelto en el código
 va marcado con [hecho].
@@ -22,7 +22,7 @@ Bundle > Create new... y guardar el `.jks` FUERA de OneDrive y del repo,
 con copia de seguridad. O por consola:
 
 ```
-keytool -genkeypair -v -keystore marsanchess-upload.jks -alias upload -keyalg RSA -keysize 2048 -validity 10000
+keytool -genkeypair -v -keystore atochess-upload.jks -alias upload -keyalg RSA -keysize 2048 -validity 10000
 ```
 
 Luego copiar `keystore.properties.example` como `keystore.properties` en la

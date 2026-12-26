@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Marsan Chess</string>
+    <string name="app_name">Atochess</string>
     <string name="app_tagline">Versión 1.0 · 2026</string>
 
     <string name="menu_new_game">Jugar</string>
@@ -169,8 +169,8 @@
     <string name="prefs_about_section">ACERCA DE</string>
     <string name="prefs_about_label">Licencias y créditos</string>
     <string name="prefs_about_tap">Versión de la app y licencia del motor Stockfish</string>
-    <string name="about_title">Marsan Chess</string>
-    <string name="about_message">Versión %1$s\n\nMarsan Chess usa el motor de ajedrez Stockfish 16 (stockfishchess.org), software libre distribuido bajo la Licencia Pública General de GNU, versión 3 (GPLv3).\n\nCon los botones de abajo puedes leer la licencia y obtener el código fuente de Stockfish.</string>
+    <string name="about_title">Atochess</string>
+    <string name="about_message">Versión %1$s\n\nAtochess usa el motor de ajedrez Stockfish 16 (stockfishchess.org), software libre distribuido bajo la Licencia Pública General de GNU, versión 3 (GPLv3).\n\nCon los botones de abajo puedes leer la licencia y obtener el código fuente de Stockfish.</string>
     <string name="about_view_license">Ver licencia</string>
     <string name="about_source_code">Código fuente</string>
     <string name="about_close">Cerrar</string>

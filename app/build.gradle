@@ -15,11 +15,11 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace 'com.marsan.chess'
+    namespace 'com.atochess'
     compileSdk 36
 
     defaultConfig {
-        applicationId "com.marsan.chess"
+        applicationId "com.atochess"
         minSdk 26
         // Google Play exige API 36 (Android 16) para apps nuevas
         targetSdk 36
