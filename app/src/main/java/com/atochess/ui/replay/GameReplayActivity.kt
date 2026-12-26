@@ -250,7 +250,10 @@ class GameReplayActivity : BaseActivity() {
             )
         }
         root.addView(boardView, LinearLayout.LayoutParams(
-            LinearLayout.LayoutParams.MATCH_PARENT, 0).apply { weight = 1f })
+            LinearLayout.LayoutParams.MATCH_PARENT, 0).apply {
+                weight  = 1f
+                gravity = Gravity.CENTER_HORIZONTAL   // si se achica, queda centrado
+            })
 
         // Panel análisis: tarjeta con el estilo del tema activo.
         // El color se DERIVA de la paleta (fondo teñido con el acento),

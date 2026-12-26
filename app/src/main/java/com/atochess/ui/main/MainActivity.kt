@@ -39,7 +39,7 @@ class MainActivity : BaseActivity() {
         applyPalette()
         setupButtons()
         applyWindowInsets()
-        matchSystemBarIcons(binding.root, palette.background)
+        matchSystemBarIcons(palette.background)
         animateEntrance()
         checkFirstLaunch()
     }
