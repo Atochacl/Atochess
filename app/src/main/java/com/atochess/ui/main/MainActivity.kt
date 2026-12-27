@@ -49,7 +49,6 @@ class MainActivity : BaseActivity() {
 
         binding.root.setBackgroundColor(palette.background)
         // El logo (tvAppIcon) va a todo color: no se tiñe con la paleta
-        binding.tvAppName.setTextColor(palette.textPrimary)
         binding.tvTagline.setTextColor(palette.textSecondary)
 
         // JUGAR — acento sólido
