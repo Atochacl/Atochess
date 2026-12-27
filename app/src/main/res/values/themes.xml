@@ -27,6 +27,7 @@
 
     <!-- ── SPLASH (pantalla completa sin barras) ── -->
     <style name="Theme.Atochess.Splash" parent="Theme.Atochess">
+        <item name="android:windowBackground">@color/white</item>
         <item name="android:windowFullscreen">true</item>
         <item name="android:windowNoTitle">true</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
