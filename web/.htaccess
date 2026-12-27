@@ -1,0 +1,39 @@
+# Atochess web · configuración para Hostinger (Apache / LiteSpeed)
+
+# Tipos correctos: el navegador exige application/wasm para compilar Stockfish.
+AddType application/wasm .wasm
+AddType text/javascript .js .mjs
+
+# Forzar HTTPS (Hostinger da el certificado SSL gratis).
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} off
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# Comprimir al enviar (el .wasm de 7 MB baja bastante menos).
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/wasm text/plain
+</IfModule>
+
+# Caché: el motor, las piezas y los logos se descargan una sola vez.
+# La página y los scripts propios se revisan en cada visita (así ven los cambios).
+<IfModule mod_headers.c>
+  <FilesMatch "\.(wasm|png|jpg|svg)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "stockfish-.*\.js$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(html|css)$|^(app|engine|review)\.js$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+
+# No listar carpetas.
+Options -Indexes
+
+# No publicar las notas internas.
+<FilesMatch "\.md$">
+  Require all denied
+</FilesMatch>

@@ -40,6 +40,8 @@ data/        Room (db/Database.kt), modelos y repositorios
 ui/          Activities: main (splash, idioma, menú, paletas), game (BoardView), prefs,
              stats, replay (grabaciones, replay + análisis, OpeningBook)
 util/        PreferencesManager, LocaleHelper, SoundManager, PieceAssets, extensiones
+web/         (fuera de Gradle) prueba de concepto para navegador: chess.js + Stockfish 17.1
+             lite WASM en un Worker, sitio estático para Hostinger; ver web/LEEME.md
 ```
 
 ## Reglas importantes
